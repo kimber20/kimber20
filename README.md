@@ -21,8 +21,6 @@ I work with **Excel, SQL (MySQL) and Power BI**, creating dashboards, KPIs, and 
 
 ## Portfolio
 - 📁 Repo: https://github.com/kimber20/bootcamp-espol-data-driven-portfolio
-- 🌐 Website: https://kimber20.github.io/bootcamp-espol-data-driven-portfolio/
-
 ---
 
 ## Contact
