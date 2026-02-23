@@ -16,11 +16,13 @@ I work with **Excel, SQL (MySQL) and Power BI**, creating dashboards, KPIs, and 
 - **Excel**: cleaning, formulas, pivot tables, charts
 - **SQL (MySQL)**: joins, group by, subqueries, optimization
 - **Power BI**: DAX basics, dashboards, KPIs, interactive reports
-
+- **04) Business Intelligence – Strategic Reporting**  
+Executive dashboards and analytical reports focused on trends, KPIs, and business insights.
 ---
 
 ## Portfolio
 - 📁 Repo: https://github.com/kimber20/bootcamp-espol-data-driven-portfolio
+- 📧 Open to opportunities in Data & BI
 ---
 
 ## Contact
